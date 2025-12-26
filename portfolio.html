@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<!-- saved from url=(0068)file:///C:/Users/asus/OneDrive/Desktop/My%20portfolio/portfolio.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<!-- Google Font -->
+<link href="./portfolio_files/css2" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f6f8;
+    color:#333;
+    line-height:1.6;
+}
+
+/* HEADER */
+header{
+    background:linear-gradient(135deg,#4e54c8,#8f94fb);
+    color:#fff;
+    padding:70px 20px;
+    text-align:center;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    max-width:600px;
+    margin:20px auto;
+    font-size:1.1rem;
+}
+
+nav{
+    margin-top:25px;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin:0 12px;
+    font-weight:500;
+}
+
+/* SECTIONS */
+section{
+    padding:70px 20px;
+    max-width:1100px;
+    margin:auto;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:45px;
+    font-size:2.3rem;
+    color:#4e54c8;
+}
+
+/* ABOUT */
+.about{
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    gap:35px;
+}
+
+.about img{
+    width:250px;
+    border-radius:12px;
+}
+
+/* SKILLS */
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.skill-box{
+    background:#fff;
+    padding:22px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* PROJECTS */
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.project-card{
+    background:#fff;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 6px 18px rgba(0,0,0,0.12);
+    transition:transform .3s;
+}
+
+.project-card:hover{
+    transform:translateY(-6px);
+}
+
+.project-card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.project-content{
+    padding:22px;
+}
+
+/* RESUME */
+.resume{
+    text-align:center;
+}
+
+.resume a{
+    display:inline-block;
+    padding:14px 28px;
+    background:#4e54c8;
+    color:#fff;
+    text-decoration:none;
+    border-radius:6px;
+    margin-top:15px;
+}
+
+/* CONTACT */
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:12px 0;
+    font-size:1.1rem;
+}
+
+/* FOOTER */
+footer{
+    background:#222;
+    color:#ccc;
+    text-align:center;
+    padding:25px;
+}
+
+footer a{
+    color:#8f94fb;
+    text-decoration:none;
+}
+
+/* ===== AWESOME TEXT REVEAL EFFECT ===== */
+
+.reveal{
+    position:relative;
+    overflow:hidden;
+    display:inline-block;
+}
+
+.reveal::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:#4e54c8;
+    transform:translateX(-100%);
+}
+
+.reveal span{
+    display:inline-block;
+    transform:translateY(120%);
+}
+
+.reveal.active::before{
+    animation:coverSlide 1s ease forwards;
+}
+
+.reveal.active span{
+    animation:textUp .8s ease forwards;
+    animation-delay:.6s;
+}
+
+@keyframes coverSlide{
+    0%{transform:translateX(-100%);}
+    50%{transform:translateX(0);}
+    100%{transform:translateX(100%);}
+}
+
+@keyframes textUp{
+    to{transform:translateY(0);}
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    header h1{font-size:2.2rem;}
+    h2{font-size:2rem;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1 class="reveal active"><span>NEHA DESHMUKH</span></h1>
+    <p class="reveal active">
+        <span>Creative Frontend Developer passionate about building beautiful and exciting webpages</span>
+
+    </p><nav>
+        <a href="file:///C:/Users/asus/OneDrive/Desktop/My%20portfolio/portfolio.html#about">About</a>
+        <a href="file:///C:/Users/asus/OneDrive/Desktop/My%20portfolio/portfolio.html#skills">Skills</a>
+        <a href="file:///C:/Users/asus/OneDrive/Desktop/My%20portfolio/portfolio.html#projects">Projects</a>
+        <a href="file:///C:/Users/asus/OneDrive/Desktop/My%20portfolio/portfolio.html#resume">Resume</a>
+        <a href="file:///C:/Users/asus/OneDrive/Desktop/My%20portfolio/portfolio.html#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="about">
+    <h2 class="reveal active"><span>About Me</span></h2>
+    <div class="about">
+        <img src="./portfolio_files/Screenshot 2025-12-20 200025.png" alt="My Image" width="200" height="200">
+            <span>
+                I am a dedicated frontend developer building user interface and also continously improving my skills in full stack development domain.
+            </span>
+        <p></p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="reveal active"><span>Skills</span></h2>
+    <div class="skills">
+        <div class="skill-box reveal active"><span>HTML5</span></div>
+        <div class="skill-box reveal active"><span>CSS3</span></div>
+        <div class="skill-box reveal active"><span>JavaScript</span></div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="reveal active"><span>Projects</span></h2>
+    <div class="projects">
+        <div class="project-card reveal active">
+            <span>
+                <img src="./portfolio_files/Screenshot 2025-12-14 211758.png" alt="robot guardian for garden" width="20" height="20">
+                <div class="project-content">
+                    <h3>Desktop Robot Guardian Of Smart Community Garden</h3>
+                    <p>IOT based project on community engagement. The main outcome of this project is to reduce water wasteage and improve plant health through data-driven irrigation. This project sucessfully integrates IoT technology to solve tangible community problems and create meaningful social impact.  </p>
+                </div>
+            </span>
+        </div>
+
+        <div class="project-card reveal active">
+            <span>
+                <img src="./portfolio_files/Screenshot 2025-12-20 202154.png" alt="personal portfolio" width="50" height="50">
+&gt;
+                <div class="project-content">
+                    <h3>Landing Page</h3>
+                    <p>Personal portfolio using HTML, CSS and JavaScript.</p>
+                </div>
+            </span>
+        </div>
+    </div>
+</section>
+
+<section id="resume">
+    <h2 class="reveal active"><span>Resume</span></h2>
+    <div class="resume">
+        <p class="reveal active"><span>Download my resume in PDF format.</span></p>
+        <a href="file:///C:/Users/asus/OneDrive/Desktop/My%20portfolio/docs/DocScanner%2027-Nov-2025%202-18%20pm%20(1).pdf" download="">Download Resume</a>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="reveal"><span>Contact</span></h2>
+    <div class="contact">
+        <p class="reveal"><span>Email: nehavd.2006@gmail.com</span></p>
+        <br>
+        <p class="reveal"><span>Phone: 7499446248</span></p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Neha Deshmukh . All Rights Reserved.</p>
+    <p>
+        <a href="https://www.linkedin.com/in/neha-deshmukh-106b99363/">LinkedIn</a> |  
+        <a href="https://github.com/dashboard">GitHub</a> |
+
+    </p>
+</footer>
+
+<script>
+const reveals = document.querySelectorAll(".reveal");
+
+const revealOnScroll = () => {
+    reveals.forEach(el => {
+        const top = el.getBoundingClientRect().top;
+        const winHeight = window.innerHeight;
+        if (top < winHeight - 80) {
+            el.classList.add("active");
+        }
+    });
+};
+
+window.addEventListener("scroll", revealOnScroll);
+revealOnScroll();
+</script>
+
+
+</body></html>
